@@ -1,0 +1,139 @@
+[
+  {
+    "ContainingType": "Capstone.API.Controllers.ITSRPAPIController",
+    "Method": "Authenticate",
+    "RelativePath": "api/ITSRPAPI/Authenticate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "password",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Capstone.API.Controllers.ITSRPAPIController",
+    "Method": "CloseRequest",
+    "RelativePath": "api/ITSRPAPI/CloseRequest",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Capstone.API.Controllers.ITSRPAPIController",
+    "Method": "Post",
+    "RelativePath": "api/ITSRPAPI/CreateNewSerRequest",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newRequest",
+        "Type": "Capstone.DAL.Model.ServiceRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Capstone.API.Controllers.ITSRPAPIController",
+    "Method": "Delete",
+    "RelativePath": "api/ITSRPAPI/Delete",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Capstone.API.Controllers.ITSRPAPIController",
+    "Method": "GetAllRequest",
+    "RelativePath": "api/ITSRPAPI/GetAllRequest",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Capstone.API.Controllers.ITSRPAPIController",
+    "Method": "GetRequestById",
+    "RelativePath": "api/ITSRPAPI/GetRequestById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reqId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Capstone.DAL.Model.ServiceRequest",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Capstone.API.Controllers.ITSRPAPIController",
+    "Method": "GetRequestsByUN",
+    "RelativePath": "api/ITSRPAPI/GetRequestsByUserName",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Capstone.API.Controllers.ITSRPAPIController",
+    "Method": "ReOpenRequest",
+    "RelativePath": "api/ITSRPAPI/reopen",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Capstone.DAL.Model.ServiceRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
